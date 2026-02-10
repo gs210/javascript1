@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Problem 4 (JS4)</title>
+</head>
+
+<body style="background-color: white; color: #0a1f44; font-family: Arial, sans-serif;">
+
+<h1><strong>Problem 4 (JS4)</strong></h1>
+<p><em>Obtains two numbers from the user indicative of a range.</em></p>
+<p><em>Will display:</em></p>
+<ul>
+  <li>odd numbers in range</li>
+  <li>sum of all numbers in range</li>
+</ul>
+<hr>
+
+<script>
+  var start = Number(prompt("Input the start of the range:"));
+  var end = Number(prompt("Input the end of the range:"));
+
+  var sum = 0;
+
+  document.write("<strong>Odd numbers in the range:</strong><br>");
+
+  for (var i = start; i <= end; i++) {
+    if (i % 2 != 0) {
+      document.write(i + "<br>");
+    }
+    sum = sum + i;
+  }
+
+  document.write("<br><strong>Sum of all numbers in the range:</strong> " + sum);
+</script>
+
+</body>
+</html>
